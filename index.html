@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Energias Renováveis no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <h1>BioAgro <span>Energia</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#energia">Fontes</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Energia Limpa Transformando o Campo</h2>
+            <p>Descubra como o sol, o vento e a biomassa impulsionam a agricultura sustentável.</p>
+            <a href="#energia" class="btn-main">Conhecer Fontes</a>
+        </div>
+    </section>
+
+    <main id="energia" class="container section">
+        <h2 class="section-title">Fontes de Energia no Campo</h2>
+        
+        <div class="cards-grid">
+            <article class="card">
+                <div class="card-image solar"></div>
+                <div class="card-content">
+                    <h3>Energia Solar</h3>
+                    <p>Utilização de painéis fotovoltaicos para bombear água e alimentar cercas elétricas na lavoura.</p>
+                    <button class="btn-card" onclick="mostrarDetalhes('Solar', 'A energia solar reduz em até 95% os custos de eletricidade nas fazendas e funciona muito bem para irrigação autônoma!')">Saber mais</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image eolica"></div>
+                <div class="card-content">
+                    <h3>Energia Eólica</h3>
+                    <p>Aerogeradores de pequeno porte aproveitam os ventos das áreas abertas para gerar eletricidade rural.</p>
+                    <button class="btn-card" onclick="mostrarDetalhes('Eólica', 'Moinhos de vento modernos geram energia dia e noite no campo, aproveitando a topografia aberta das propriedades.')">Saber mais</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image biomassa"></div>
+                <div class="card-content">
+                    <h3>Biomassa & Biogás</h3>
+                    <p>Transformação de resíduos orgânicos e esterco animal em gás e combustível limpo para os tratores.</p>
+                    <button class="btn-card" onclick="mostrarDetalhes('Biomassa', 'O biogás transforma o que seria lixo/poluição em energia barata e ainda gera biofertilizante para o solo!')">Saber mais</button>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <section id="contato" class="bg-light section">
+        <div class="container form-container">
+            <h2>Gostou? Deixe seu contato para saber mais!</h2>
+            <form id="form-contato">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" required placeholder="Digite seu nome">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required placeholder="seu@email.com">
+                </div>
+                <button type="submit" class="btn-submit">Enviar Interesse</button>
+            </form>
+            <div id="form-mensagem" class="hiddenMsg"></div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 - Portal de Energias Renováveis no Campo. Projeto Agrinho.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
